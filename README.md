@@ -43,8 +43,8 @@ This project was completed as part of the **Génie Informatique S8** curriculum 
 | Name | Role | Contact |
 | :--- | :--- | :--- |
 | **Yasser LAKRAIMI** | Contributor, Developer | yasserlk27@gmail.com |
-| MATLOUB Rayane | Contributor, Developer | *(Add Email)* |
-| HOUJJAJI Akram | Contributor, Developer | *(Add Email)* |
+| **MATLOUB Rayane** | Contributor, Developer | rayane.matloub2@gmail.com |
+| HOUJJAJI Akram | Contributor, Developer | houjjaji.ensa@uhp.ac.ma |
 
 *Project supervised by: Mme AIT LBACHIR Ilhame*
 
